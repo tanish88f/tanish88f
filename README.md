@@ -11,7 +11,7 @@ I study mathematics and computer science at Iowa State University. I came to res
 - [Finite energy and optimal states for static times of a quantum scalar field](https://doi.org/10.5281/zenodo.25549195) (Zenodo, 2026)
 - [The vacuum energy density and the fourth moment of the neutrino mass spectrum](https://doi.org/10.5281/zenodo.25549142) (Zenodo, 2026)
 
-In preparation: *Quantum fields and the phase space of general relativity* and *The structure of quantum evolution under ultraviolet removal*.
+In preparation: *Quantum fields and the phase space of general relativity* and *Composition of quantum evolutions after removal of the ultraviolet cutoff*.
 
 **Quantitative finance** · [all seven papers](https://tanish88f.github.io/finance)
 
