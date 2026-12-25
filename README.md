@@ -2,7 +2,7 @@
 
 **[tanish88f.github.io](https://tanish88f.github.io)** · [CV](https://tanish88f.github.io/cv) · [Résumé](https://tanish88f.github.io/resume) · [Quantitative résumé](https://tanish88f.github.io/quant) · [ORCID](https://orcid.org/0009-0004-4755-6169) · [LinkedIn](https://www.linkedin.com/in/tanish-singh-tech)
 
-I study mathematics and computer science at Iowa State University. I came to research through quantum computing, artificial intelligence and astronomy images, and one question has stayed with me: how much can we really conclude from what we have? I now ask it about quantum theory and about estimates of financial risk.
+I study mathematics and computer science at Iowa State University
 
 **Mathematical physics** · [all research](https://tanish88f.github.io/research)
 
