@@ -10,8 +10,9 @@ I study mathematics and computer science at Iowa State University.
 - [The Born Rule on a Factor and Its Commutant](https://doi.org/10.5281/zenodo.24718262) (Zenodo, 2026)
 - [Finite energy and optimal states for static times of a quantum scalar field](https://doi.org/10.5281/zenodo.25549195) (Zenodo, 2026)
 - [The vacuum energy density and the fourth moment of the neutrino mass spectrum](https://doi.org/10.5281/zenodo.25549142) (Zenodo, 2026)
+- [Composition of quantum evolutions after removal of the ultraviolet cutoff](https://doi.org/10.5281/zenodo.25621902) (Zenodo, 2026)
 
-In preparation: *Quantum fields and the phase space of general relativity* and *Composition of quantum evolutions after removal of the ultraviolet cutoff*.
+In preparation: *Quantum fields and the phase space of general relativity*.
 
 **Quantitative finance** · [all seven papers](https://tanish88f.github.io/finance)
 
